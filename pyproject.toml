@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ltp-eval"
+version = "0.1.0"
+description = "Automated multi-context Law-of-Total-Probability (LTP) coherence evaluation, split conformal risk control, and anytime-valid e-process drift monitoring for LLMs."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Mirza Niaz Zaman Elin", email = "niazmirza111@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+]
+keywords = [
+    "ai-evaluation",
+    "llm-safety",
+    "quantum-cognition",
+    "law-of-total-probability",
+    "conformal-risk-control",
+    "e-process",
+    "drift-detection",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+hf = [
+    "torch>=2.1.0",
+    "transformers>=4.40.0",
+    "accelerate>=0.26.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["ltp_eval*"]

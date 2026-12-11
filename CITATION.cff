@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use LTP-Eval in your research or evaluation pipeline, please cite it as below."
+title: "LTP-Eval: Automated Multi-Context Coherence, Conformal Calibration, and Drift Evaluation Suite"
+version: 0.1.0
+date-released: 2026-12-11
+license: MIT
+authors:
+  - family-names: Elin
+    given-names: Mirza Niaz Zaman
+    email: niazmirza111@gmail.com
+keywords:
+  - AI evaluation
+  - Law of Total Probability
+  - quantum cognition
+  - split conformal risk control
+  - e-process drift monitoring
